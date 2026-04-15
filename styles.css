@@ -638,3 +638,56 @@ button:focus-visible,
     flex-direction: column;
   }
 }
+
+/* Premium overrides */
+.metric-card, .prep-card, .drill-card, .timeline-item, .hero-grid div, .glow-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.metric-card:hover, .prep-card:hover, .drill-card:hover, .timeline-item:hover, .hero-grid div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.scenario-tab {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scenario-tab:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.scenario-tab.active:hover {
+  background: linear-gradient(135deg, rgba(141, 240, 203, 0.22), rgba(141, 240, 203, 0.12));
+}
+
+.button {
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.timeline-badge {
+  box-shadow: 0 4px 12px rgba(244, 207, 136, 0.15);
+}
+
+.drill-index {
+  box-shadow: 0 4px 12px rgba(141, 240, 203, 0.15);
+}
+
+.hero-stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-stat-card::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.03) 0%, transparent 100%);
+  pointer-events: none;
+}

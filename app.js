@@ -1,15 +1,15 @@
 const scenarios = {
   tournament: {
     scoringFloor: '72.8',
-    scoringFloorNote: 'When driver stays in play and approach starts favor center-green, the card stabilizes quickly.',
-    trendValue: '+1.4 better',
-    trendNote: 'Strokes gained approach has improved across the last three rounds.',
-    topLeak: 'Short-right 7-iron miss',
-    topLeakNote: 'This miss pattern creates awkward bunker and pitch recoveries from 145–165.',
-    bestWeapon: 'Driver carry window',
-    bestWeaponNote: 'Launch and face stability are creating the easiest birdie looks of the bag.',
+    scoringFloorNote: 'When driver stays in play and approach start lines favor center-green, SG: Total climbs rapidly.',
+    trendValue: '+1.4 SG',
+    trendNote: 'SG: Approach has trended positive across the last three rounds.',
+    topLeak: 'Spin loft issues on mid-irons',
+    topLeakNote: 'Face slightly open to path creates excessive spin loft, bleeding distance and leaking short-right from 145–165.',
+    bestWeapon: 'SG: Off-the-Tee',
+    bestWeaponNote: 'Optimal dynamic loft and path/face control are maximizing driver carry and fairway proximity.',
     weatherValue: '62°F · 9 mph NW · firm air',
-    weatherNote: 'Ball flight should hold line; only the exposed par-3s need extra start-line discipline.',
+    weatherNote: 'Flight will hold its line; exposed par-3s require strict start-line commitments.',
     courseFitValue: 'Favorable',
     courseFitNote: 'Tree-lined but generous if you commit to your stock cut and avoid forcing draw windows.',
     teeBiasValue: 'Favor left-center',
@@ -18,29 +18,29 @@ const scenarios = {
     commitmentsNote: 'Take 3-wood on 4, center-green on every front-nine par-3, and no hero shots from wet rough.',
     fitSummary: 'The routing rewards disciplined tee lines more than raw aggression. Play for angle, not maximum distance.',
     fitBars: [
-      { label: 'Driver fit', value: 86 },
-      { label: 'Mid-iron control', value: 74 },
-      { label: 'Scrambling demand', value: 62 },
-      { label: 'Wind exposure', value: 41 }
+      { label: 'SG: OTT Demand', value: 86 },
+      { label: 'SG: APP Control', value: 74 },
+      { label: 'Scrambling Demand', value: 62 },
+      { label: 'Wind Exposure', value: 41 }
     ],
     sessionTotal: '72 min',
     priorities: [
-      { title: 'Neutralize short-right iron start line', detail: 'Bias setup 1 yard left and keep chest speed through impact.' },
-      { title: 'Preserve driver advantage', detail: 'Rehearse only stock cut windows you will actually use tomorrow.' },
+      { title: 'Neutralize open face-to-path on mid-irons', detail: 'Bias setup 1 yard left and keep chest speed through impact.' },
+      { title: 'Preserve SG: OTT advantage', detail: 'Rehearse only stock cut windows you will actually use tomorrow.' },
       { title: 'Keep front-nine speed tidy', detail: 'Lag putt pace has to eliminate three-putt stress.' }
     ],
     drills: [
-      { title: '7-Iron Gate Ladder', desc: 'Hit 12 balls through a start-line gate while finishing chest-high. Track centered contact and carry variance.', time: '26 min' },
+      { title: 'Start-Line Gate Ladder', desc: 'Hit 12 balls through a start-line gate while finishing chest-high. Track centered contact and carry variance.', time: '26 min' },
       { title: 'Tournament Tee Ball Matrix', desc: 'Alternate driver and 3-wood to three imagined landing windows. Only count balls that finish on the intended side of center.', time: '24 min' },
       { title: 'Long-Putt Pace Run', desc: 'Three stations from 28, 36, and 44 feet. The ball must finish inside a 3-foot capture ring.', time: '22 min' }
     ],
     timeline: [
-      { tag: 'Round', title: 'Club Championship Qualifier · 74 (+2)', text: '14 greens, 31 putts, and only one bogey from inside 160. Lost shots on two short-right iron misses.', badge: '74' },
+      { tag: 'Round', title: 'Club Championship Qualifier · 74 (+2)', text: '14 GIR, 31 putts, and only one bogey from inside 160. Lost shots on two short-right iron misses.', badge: '74' },
       { tag: 'Practice', title: 'Wedge combine · 48 min', text: 'Distance control tightened from 70–95 yards. Carry buckets were more consistent after slowing transition.', badge: 'W' },
       { tag: 'Round', title: 'North Ridge · 77 (+5)', text: 'Wind exposed face control with the 7-iron. Driver remained a net positive all day.', badge: '77' },
       { tag: 'Practice', title: 'Putting block · 35 min', text: 'Improved make rate from 6–8 feet and better lag pace on downhill sliders.', badge: 'P' }
     ],
-    dispersionCaption: 'Most approach misses are landing short-right of the target window, suggesting face slightly open with speed leakage.',
+    dispersionCaption: 'Most approach misses are landing short-right of the target window, suggesting an open face angle relative to path with speed leakage.',
     target: { x: 250, y: 92 },
     shots: [
       { x: 256, y: 102, r: 7 },
@@ -50,7 +50,11 @@ const scenarios = {
       { x: 300, y: 162, r: 8 },
       { x: 236, y: 110, r: 6 },
       { x: 272, y: 152, r: 7 },
-      { x: 312, y: 178, r: 8 }
+      { x: 312, y: 178, r: 8 },
+      { x: 280, y: 110, r: 6 },
+      { x: 295, y: 140, r: 7 },
+      { x: 270, y: 125, r: 8 },
+      { x: 305, y: 155, r: 7 }
     ]
   },
   wind: {
@@ -58,10 +62,10 @@ const scenarios = {
     scoringFloorNote: 'The number is still playable if ball flight windows stay low and you resist chasing tucked flags.',
     trendValue: 'Stable',
     trendNote: 'Driving remains reliable, but crosswind approaches increase bogey volatility.',
-    topLeak: 'High-spin pull into gust',
-    topLeakNote: 'Misses left are getting exaggerated by the wind and leaving delicate recoveries from rough.',
-    bestWeapon: 'Flighted hybrid',
-    bestWeaponNote: 'The low-launch hybrid window is the cleanest answer to exposed tee shots and long approaches.',
+    topLeak: 'Steep AoA into wind',
+    topLeakNote: 'Steep angle of attack creates excessive spin; wind exaggerates the pull-hook, leaving short-sided recoveries.',
+    bestWeapon: 'Flighted long-irons',
+    bestWeaponNote: 'Spin reduction on long-iron knockdowns provides the most reliable fairway finders on exposed holes.',
     weatherValue: '57°F · 18 mph WSW · gusts to 28',
     weatherNote: 'Everything on the ridge holes plays at least one club longer into the wind and one curve category bigger downwind.',
     courseFitValue: 'Manageable',
@@ -69,13 +73,13 @@ const scenarios = {
     teeBiasValue: 'Take the wide side',
     teeBiasNote: 'Use the breeze and choose the side with the cleanest next shot, even if it means less distance.',
     commitmentsValue: '4 commitments locked',
-    commitmentsNote: 'Flight wedges down, take hybrid on 6 and 13, no attacking back-right pins, and always rehearse a low finish.',
+    commitmentsNote: 'Flight wedges down, take long-irons on 6 and 13, no attacking back-right pins, and always rehearse a low finish.',
     fitSummary: 'This becomes a patience test. Your edge shifts from aggression to trajectory management and disciplined misses.',
     fitBars: [
-      { label: 'Driver fit', value: 71 },
-      { label: 'Mid-iron control', value: 63 },
-      { label: 'Scrambling demand', value: 78 },
-      { label: 'Wind exposure', value: 92 }
+      { label: 'SG: OTT Demand', value: 71 },
+      { label: 'SG: APP Control', value: 63 },
+      { label: 'Scrambling Demand', value: 78 },
+      { label: 'Wind Exposure', value: 92 }
     ],
     sessionTotal: '68 min',
     priorities: [
@@ -84,14 +88,14 @@ const scenarios = {
       { title: 'Train up-and-down resilience', detail: 'Expect fewer perfect looks and rehearse recovery decisions accordingly.' }
     ],
     drills: [
-      { title: 'Knockdown Corridor', desc: 'Three ball sets with 8-iron, 6-iron, and hybrid. Goal is flat trajectory that lands inside a narrow distance band.', time: '24 min' },
+      { title: 'Knockdown Corridor', desc: 'Three ball sets with 8-iron, 6-iron, and long-irons. Goal is flat trajectory that lands inside a narrow distance band.', time: '24 min' },
       { title: 'Crosswind Tee Simulation', desc: 'Pick a start line and shape only one stock shot. Track whether your miss finishes on the safe side.', time: '20 min' },
       { title: 'Rough-to-Tight Scramble Circuit', desc: 'Alternate bunker, collar, and first-cut lies to a 6-foot circle with one-club landing spots.', time: '24 min' }
     ],
     timeline: [
       { tag: 'Round', title: 'Harbor Dunes · 76 (+4)', text: 'Kept doubles off the card, but left-miss irons stalled momentum on the back nine.', badge: '76' },
       { tag: 'Practice', title: 'Trajectory session · 42 min', text: 'Best progress came with 80 percent speed and a held-off finish.', badge: 'T' },
-      { tag: 'Round', title: 'Match prep · 75 (+3)', text: 'Hybrid was the hero on exposed holes. One poor wedge flight cost a birdie look.', badge: '75' },
+      { tag: 'Round', title: 'Match prep · 75 (+3)', text: 'Flighted irons were the hero on exposed holes. One poor wedge flight cost a birdie look.', badge: '75' },
       { tag: 'Practice', title: 'Short-game ladder · 30 min', text: 'Improved contact from damp rough and tighter rollout prediction.', badge: 'S' }
     ],
     dispersionCaption: 'In the wind scenario, the cluster stretches left-to-right with a slight left bias, which points to unstable face control under gust pressure.',
@@ -104,7 +108,11 @@ const scenarios = {
       { x: 308, y: 152, r: 7 },
       { x: 198, y: 150, r: 8 },
       { x: 274, y: 166, r: 6 },
-      { x: 232, y: 176, r: 7 }
+      { x: 232, y: 176, r: 7 },
+      { x: 210, y: 135, r: 7 },
+      { x: 225, y: 160, r: 8 },
+      { x: 255, y: 150, r: 6 },
+      { x: 190, y: 140, r: 7 }
     ]
   },
   recovery: {
@@ -126,10 +134,10 @@ const scenarios = {
     commitmentsNote: 'Swing at 90 percent, commit to stock wedge yardages, and treat every 8-footer as a scoring rep.',
     fitSummary: 'Recovery week favors a lower-intensity blueprint. Score through discipline, not force.',
     fitBars: [
-      { label: 'Driver fit', value: 68 },
-      { label: 'Mid-iron control', value: 70 },
-      { label: 'Scrambling demand', value: 58 },
-      { label: 'Wind exposure', value: 36 }
+      { label: 'SG: OTT Demand', value: 68 },
+      { label: 'SG: APP Control', value: 70 },
+      { label: 'Scrambling Demand', value: 58 },
+      { label: 'Wind Exposure', value: 36 }
     ],
     sessionTotal: '60 min',
     priorities: [
@@ -158,7 +166,11 @@ const scenarios = {
       { x: 250, y: 154, r: 7 },
       { x: 224, y: 148, r: 7 },
       { x: 278, y: 150, r: 6 },
-      { x: 244, y: 168, r: 7 }
+      { x: 244, y: 168, r: 7 },
+      { x: 240, y: 125, r: 6 },
+      { x: 260, y: 135, r: 6 },
+      { x: 248, y: 160, r: 7 },
+      { x: 255, y: 145, r: 6 }
     ]
   }
 };
@@ -239,29 +251,38 @@ function renderDispersion(data) {
   const rings = [34, 64, 96];
   const svg = [];
 
-  svg.push('<defs><linearGradient id="fairwayGlow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#123447" /><stop offset="100%" stop-color="#0a1a28" /></linearGradient></defs>');
+  svg.push('<defs>');
+  svg.push('  <linearGradient id="fairwayGlow" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#123447" /><stop offset="100%" stop-color="#0a1a28" /></linearGradient>');
+  svg.push('  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="blur" /><feComposite in="SourceGraphic" in2="blur" operator="over" /></filter>');
+  svg.push('  <filter id="shotGlow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2" result="blur" /><feComposite in="SourceGraphic" in2="blur" operator="over" /></filter>');
+  svg.push('</defs>');
+  
   svg.push('<rect x="0" y="0" width="500" height="320" rx="24" fill="url(#fairwayGlow)" />');
-  svg.push('<rect x="85" y="42" width="330" height="230" rx="120" fill="rgba(141,240,203,0.08)" stroke="rgba(141,240,203,0.14)" />');
+  svg.push('<rect x="85" y="42" width="330" height="230" rx="120" fill="rgba(141,240,203,0.06)" stroke="rgba(141,240,203,0.18)" stroke-width="1.5" />');
   svg.push('<line x1="250" y1="30" x2="250" y2="285" stroke="rgba(255,255,255,0.08)" stroke-dasharray="6 8" />');
   svg.push('<line x1="100" y1="92" x2="400" y2="92" stroke="rgba(255,255,255,0.08)" stroke-dasharray="6 8" />');
 
   rings.forEach((ring) => {
-    svg.push(`<circle cx="${target.x}" cy="${target.y}" r="${ring}" fill="none" stroke="rgba(244,207,136,0.14)" stroke-dasharray="5 8" />`);
+    svg.push(`<circle cx="${target.x}" cy="${target.y}" r="${ring}" fill="none" stroke="rgba(244,207,136,0.18)" stroke-dasharray="4 6" />`);
   });
 
-  svg.push(`<circle cx="${target.x}" cy="${target.y}" r="9" fill="#f4cf88" stroke="rgba(255,255,255,0.7)" stroke-width="2" />`);
-  svg.push(`<text x="${target.x + 16}" y="${target.y - 12}" fill="#f4cf88" font-size="12" font-family="system-ui">Target</text>`);
+  // Center target dot
+  svg.push(`<circle cx="${target.x}" cy="${target.y}" r="8" fill="#f4cf88" filter="url(#glow)" stroke="rgba(255,255,255,0.9)" stroke-width="2" />`);
+  svg.push(`<text x="${target.x + 18}" y="${target.y - 12}" fill="#f4cf88" font-size="12" font-weight="600" font-family="system-ui">Target</text>`);
 
+  // Shots
   shots.forEach((shot, index) => {
-    const opacity = 0.38 + (index * 0.06);
-    svg.push(`<circle cx="${shot.x}" cy="${shot.y}" r="${shot.r + 7}" fill="rgba(255,145,120,0.08)" />`);
-    svg.push(`<circle cx="${shot.x}" cy="${shot.y}" r="${shot.r}" fill="rgba(255,145,120,${opacity.toFixed(2)})" stroke="rgba(255,255,255,0.18)" stroke-width="1" />`);
+    const opacity = 0.45 + (index * 0.04);
+    // Outer halo
+    svg.push(`<circle cx="${shot.x}" cy="${shot.y}" r="${shot.r + 6}" fill="rgba(255,145,120,0.12)" />`);
+    // Inner dot
+    svg.push(`<circle cx="${shot.x}" cy="${shot.y}" r="${shot.r}" fill="rgba(255,145,120,${opacity.toFixed(2)})" filter="url(#shotGlow)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" />`);
   });
 
-  svg.push('<text x="20" y="26" fill="#9bb1c3" font-size="12" font-family="system-ui">Long</text>');
-  svg.push('<text x="20" y="304" fill="#9bb1c3" font-size="12" font-family="system-ui">Short</text>');
-  svg.push('<text x="452" y="170" fill="#9bb1c3" font-size="12" font-family="system-ui">Right</text>');
-  svg.push('<text x="20" y="170" fill="#9bb1c3" font-size="12" font-family="system-ui">Left</text>');
+  svg.push('<text x="24" y="28" fill="#9bb1c3" font-size="12" font-weight="500" font-family="system-ui">Long</text>');
+  svg.push('<text x="24" y="304" fill="#9bb1c3" font-size="12" font-weight="500" font-family="system-ui">Short</text>');
+  svg.push('<text x="448" y="170" fill="#9bb1c3" font-size="12" font-weight="500" font-family="system-ui">Right</text>');
+  svg.push('<text x="24" y="170" fill="#9bb1c3" font-size="12" font-weight="500" font-family="system-ui">Left</text>');
 
   dispersionChart.innerHTML = svg.join('');
 }
