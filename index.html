@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinseeker | Personal Golf Command Center</title>
+  <meta name="description" content="Pinseeker is a premium personal golf command center for practice planning, miss-pattern forensics, and round prep." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">P</div>
+        <div>
+          <p class="eyebrow">Personal performance system</p>
+          <h1>Pinseeker</h1>
+        </div>
+      </div>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#prep">Round Prep</a>
+        <a href="#practice">Practice Plan</a>
+        <a href="#forensics">Forensics</a>
+      </nav>
+    </header>
+
+    <main id="mainContent" tabindex="-1">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="kicker">Lower variance. Better decisions. Cleaner cards.</p>
+          <h2>Your premium golf command center for turning misses into a scoring plan.</h2>
+          <p class="hero-text">
+            Practice with intention, diagnose dispersion before it leaks strokes, and walk onto the first tee with tactical commitments already made.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#practice">Open today’s plan</a>
+            <a class="button button-secondary" href="#forensics">Study miss pattern</a>
+          </div>
+          <ul class="hero-points">
+            <li>Scoring floor anchored by believable seeded round data</li>
+            <li>Prep notes for weather, course fit, and tee-shot strategy</li>
+            <li>Actionable drills mapped to the top scoring leaks</li>
+          </ul>
+        </div>
+        <div class="hero-aside">
+          <div class="hero-stat-card glow-card">
+            <span class="stat-label">Current target</span>
+            <strong>Break 74 with zero doubles</strong>
+            <p>Best path: preserve driving advantage, neutralize short-right iron miss, and commit to conservative misses on front-nine approaches.</p>
+          </div>
+          <div class="hero-grid">
+            <div>
+              <span>Handicap Index</span>
+              <strong>4.8</strong>
+            </div>
+            <div>
+              <span>Last 5 scoring avg</span>
+              <strong>75.6</strong>
+            </div>
+            <div>
+              <span>Greens hit</span>
+              <strong>61%</strong>
+            </div>
+            <div>
+              <span>Penalty rate</span>
+              <strong>0.8</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="dashboard" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Performance snapshot</p>
+            <h3>Scoring dashboard</h3>
+          </div>
+          <p class="section-note">Three seeded scenarios update the full command center: tournament week, windy grind, and recovery build.</p>
+        </div>
+
+        <div class="scenario-switch" role="group" aria-label="Scenario switcher">
+          <button class="scenario-tab active" type="button" data-scenario="tournament" aria-pressed="true">Tournament week</button>
+          <button class="scenario-tab" type="button" data-scenario="wind" aria-pressed="false">Windy grind</button>
+          <button class="scenario-tab" type="button" data-scenario="recovery" aria-pressed="false">Recovery build</button>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="metric-card panel">
+            <span class="metric-label">Scoring floor</span>
+            <strong id="scoringFloor">72.8</strong>
+            <p id="scoringFloorNote">When driver stays in play and approach starts favor center-green, the card stabilizes quickly.</p>
+          </article>
+          <article class="metric-card panel">
+            <span class="metric-label">Trend</span>
+            <strong id="trendValue">+1.4 better</strong>
+            <p id="trendNote">Strokes gained approach has improved across the last three rounds.</p>
+          </article>
+          <article class="metric-card panel">
+            <span class="metric-label">Top leak</span>
+            <strong id="topLeak">Short-right 7-iron miss</strong>
+            <p id="topLeakNote">This miss pattern creates awkward bunker and pitch recoveries from 145–165.</p>
+          </article>
+          <article class="metric-card panel accent-card">
+            <span class="metric-label">Best weapon</span>
+            <strong id="bestWeapon">Driver carry window</strong>
+            <p id="bestWeaponNote">Launch and face stability are creating the easiest birdie looks of the bag.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="prep" class="section two-column">
+        <article class="panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Round prep</p>
+              <h3>Decision support before the first tee</h3>
+            </div>
+          </div>
+          <div class="prep-grid">
+            <div class="prep-card">
+              <span>Weather</span>
+              <strong id="weatherValue">62°F · 9 mph NW · firm air</strong>
+              <p id="weatherNote">Ball flight should hold line; only the exposed par-3s need extra start-line discipline.</p>
+            </div>
+            <div class="prep-card">
+              <span>Course fit</span>
+              <strong id="courseFitValue">Favorable</strong>
+              <p id="courseFitNote">Tree-lined but generous if you commit to your stock cut and avoid forcing draw windows.</p>
+            </div>
+            <div class="prep-card">
+              <span>Tee-shot bias</span>
+              <strong id="teeBiasValue">Favor left-center</strong>
+              <p id="teeBiasNote">Misses can release from left rough; right side brings blocked angles and one penalty zone into play.</p>
+            </div>
+            <div class="prep-card">
+              <span>Tactical commitments</span>
+              <strong id="commitmentsValue">3 commitments locked</strong>
+              <p id="commitmentsNote">Take 3-wood on 4, center-green on every front-nine par-3, and no hero shots from wet rough.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel course-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Course lens</p>
+              <h3>Fit index</h3>
+            </div>
+          </div>
+          <div class="fit-bars" id="fitBars"></div>
+          <div class="fit-summary">
+            <p id="fitSummary">The routing rewards disciplined tee lines more than raw aggression. Play for angle, not maximum distance.</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="practice" class="section two-column">
+        <article class="panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Practice plan</p>
+              <h3>Today’s high-yield session</h3>
+            </div>
+            <span class="session-total" id="sessionTotal">72 min</span>
+          </div>
+          <div class="drills" id="drillsList"></div>
+        </article>
+
+        <article class="panel micro-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Priority stack</p>
+              <h3>What moves the score first</h3>
+            </div>
+          </div>
+          <ol class="priority-list" id="priorityList"></ol>
+        </article>
+      </section>
+
+      <section id="forensics" class="section two-column forensics-layout">
+        <article class="panel dispersion-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Miss-pattern forensics</p>
+              <h3>Dispersion map</h3>
+            </div>
+            <div class="dispersion-legend">
+              <span><i class="legend-dot target-dot"></i> Target</span>
+              <span><i class="legend-dot miss-dot"></i> Miss cluster</span>
+            </div>
+          </div>
+          <svg id="dispersionChart" viewBox="0 0 500 320" role="img" aria-label="Golf dispersion chart"></svg>
+          <p class="dispersion-caption" id="dispersionCaption">Most approach misses are landing short-right of the target window, suggesting face slightly open with speed leakage.</p>
+        </article>
+
+        <article class="panel timeline-panel">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Recent rounds</p>
+              <h3>Timeline</h3>
+            </div>
+          </div>
+          <div class="timeline" id="timelineList"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">Scenario switching requires JavaScript, but the default tournament view remains available.</div>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
