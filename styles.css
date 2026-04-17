@@ -1,7 +1,7 @@
 :root {
   --bg: #07111a;
   --bg-alt: #0c1823;
-  --panel: rgba(11, 25, 37, 0.82);
+  --panel: rgba(11, 25, 37, 0.95);
   --panel-strong: rgba(15, 34, 50, 0.96);
   --border: rgba(169, 198, 219, 0.14);
   --text: #eef6fb;
@@ -35,13 +35,6 @@ body {
   min-height: 100vh;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(120deg, rgba(255,255,255,0.03), transparent 35%, rgba(255,255,255,0.01));
-}
 
 .skip-link {
   position: absolute;
@@ -68,10 +61,7 @@ body::before {
 }
 
 .topbar,
-.section,
-.hero,
-.dashboard-grid,
-.two-column {
+.section {
   position: relative;
   z-index: 1;
 }
@@ -161,7 +151,7 @@ button:focus-visible,
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  backdrop-filter: blur(16px);
+
 }
 
 .hero {
@@ -295,12 +285,12 @@ button:focus-visible,
   margin-bottom: 18px;
 }
 
-.section-heading h3 {
+.section-heading h2 {
   margin: 4px 0 0;
   font-size: 1.55rem;
 }
 
-.section-heading.compact h3 {
+.section-heading.compact h2 {
   font-size: 1.3rem;
 }
 
@@ -573,12 +563,20 @@ button:focus-visible,
   .skip-link {
     transition: none;
   }
+
+  .metric-card, .prep-card, .drill-card, .timeline-item,
+  .hero-grid div, .glow-card, .scenario-tab, .button {
+    transition: none;
+  }
+  .metric-card:hover, .prep-card:hover, .drill-card:hover,
+  .timeline-item:hover, .hero-grid div:hover, .button:hover {
+    transform: none;
+  }
 }
 
 @media (max-width: 1080px) {
   .hero,
-  .two-column,
-  .dashboard-grid {
+  .two-column {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -684,10 +682,4 @@ button:focus-visible,
   overflow: hidden;
 }
 
-.hero-stat-card::after {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: linear-gradient(135deg, rgba(255,255,255,0.03) 0%, transparent 100%);
-  pointer-events: none;
-}
+
