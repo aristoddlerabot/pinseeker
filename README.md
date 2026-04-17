@@ -4,10 +4,9 @@ Pinseeker is a polished zero-dependency static golf web app MVP for practice pla
 
 ## Local run
 
-From the project directory:
+From the project root:
 
 ```bash
-cd /Users/foxtrot/Projects/pinseeker
 python3 -m http.server 8000
 ```
 
